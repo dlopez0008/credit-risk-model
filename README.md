@@ -82,7 +82,7 @@ The ROC curve evaluates the model's ability to distinguish between borrowers who
 ![ROC Curve](images/roc_curve.png)
 
 ### Confusion Matrix
-The confusion matrix illustrates correct and incorrect classifications using a 0.35 probability threshold.
+The confusion matrix illustrates correct and incorrect classifications using a 0.38 probability threshold.
 
 ![Confusion Matrix](images/confusion_matrix.png)
 
@@ -93,19 +93,6 @@ The calibration curve compares predicted default probabilities with observed def
 
 ### Risk Decile Analysis
 Borrowers are divided into ten groups based on predicted risk, illustrating how observed default rates change across risk levels.
-
-![Risk Deciles](images/risk_deciles.png)
-
-| Metric | Result |
-|---|---:|
-| ROC-AUC | 0.8070 |
-| Gini Coefficient | 0.6139 |
-| KS Statistic | 46.90% |
-| Brier Score | 0.1242 |
-| Accuracy | 81.89% |
-| Default Precision | 59.06% |
-| Default Recall | 55.49% |
-| Default F1-Score | 0.5722 |
 
 The classification metrics above use a probability threshold of 0.35. This threshold was explored on the test set, so these threshold-dependent results should be treated as exploratory rather than as an independent final validation.
 
